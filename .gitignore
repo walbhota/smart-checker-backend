@@ -1,0 +1,9 @@
+/__pycache__
+/test_venv
+/.vscode
+/nlpchatbot-venv
+/nlpchatbot-env
+/venv
+model/trained_model.pkl
+disease_data.csv
+/env
